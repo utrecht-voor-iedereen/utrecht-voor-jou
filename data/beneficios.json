@@ -354,9 +354,9 @@
     "type": "subsidio",
     "wijk": "all",
     "verificationStatus": "verificado",
-    "lastReviewed": "2026-07-27",
+    "lastReviewed": "2026-12-08",
     "expiresSoon": false,
-    "officialUrl": "https://www.hdsr.nl/zelf-regelen/initiatiefnemers-onderhoudsplichtigen/subsidieregeling-blauwe/",
+    "officialUrl": "https://www.hdsr.nl/aanvragen-regelen/subsidieregeling-bbi/",
     "amount": { "max": 5000, "currency": "EUR", "period": "once" },
     "profiles": ["iedereen"],
     "searchAliases": {
@@ -1292,9 +1292,9 @@
     "type": "servicio",
     "wijk": "all",
     "verificationStatus": "verificado",
-    "lastReviewed": "2026-07-27",
+    "lastReviewed": "2026-12-08",
     "expiresSoon": false,
-    "officialUrl": "https://www.utrecht.nl/werk-en-inkomen/geld-en-hulp-bij-rondkomen/hulp-bij-geldzorgen-en-schulden/hoe-werkt-hulp-bij-schulden-van-de-gemeente",
+    "officialUrl": "https://www.utrecht.nl/werk-en-inkomen/geld-en-hulp-bij-rondkomen/hulp-bij-geldzorgen-en-schulden/hulp-bij-schulden-zo-werkt-het",
     "profiles": ["iedereen", "lage-inkomens"],
     "searchAliases": {
       "all": ["schulden", "schuldhulp", "schuldhulpverlening", "geldzorgen", "buurtteam", "betalingsachterstand"]
